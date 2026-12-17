@@ -2,7 +2,7 @@
 
 ## What we’re building
 
-Our radio players live in your Mac’s menu bar. Switch stations and see what’s playing without leaving the app you’re in.
+This is where we try out new ideas and share the side projects we build in our spare time.
 
 **[FunRadioBar](https://github.com/itinn-labs/FunRadioBar)** · Available now<br>
 Tune in to Slovak and Czech radio from the Mac menu bar. Pick a station from the built-in list, star your favorites and see what’s coming up next.
@@ -16,4 +16,4 @@ Build your own radio library. Search for stations around the world, bring an M3U
 
 ---
 
-Found a bug or have an idea? Open an issue for [RadioNook](https://github.com/itinn-labs/radionook/issues) or [FunRadioBar](https://github.com/itinn-labs/FunRadioBar/issues). You can write in English or Slovak.
+Found a bug or have an idea? Open an issue for [RadioNook](https://github.com/itinn-labs/radionook/issues) or [FunRadioBar](https://github.com/itinn-labs/FunRadioBar/issues).
