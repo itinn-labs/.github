@@ -4,16 +4,4 @@
 
 This is where we try out new ideas and share the side projects we build in our spare time.
 
-**[FunRadioBar](https://github.com/itinn-labs/FunRadioBar)** · Available now<br>
-Tune in to Slovak and Czech radio from the Mac menu bar. Pick a station from the built-in list, star your favorites and see what’s coming up next.
-
-[Download for Mac](https://github.com/itinn-labs/FunRadioBar/releases/latest/download/FunRadioBar.zip) · [Read the guide](https://github.com/itinn-labs/FunRadioBar#on-your-mac)
-
-**[RadioNook](https://radionook.itinn.eu/)** · Coming soon<br>
-Build your own radio library. Search for stations around the world, bring an M3U playlist or paste a stream link. Pin the mini player to your desktop to see what’s playing.
-
-[Preview RadioNook](https://radionook.itinn.eu/) · [Explore the player](https://github.com/itinn-labs/radionook#light-and-dark-themes)
-
----
-
-Found a bug or have an idea? Open an issue for [RadioNook](https://github.com/itinn-labs/radionook/issues) or [FunRadioBar](https://github.com/itinn-labs/FunRadioBar/issues).
+Found a bug or have an idea? Open an issue in the project’s repository.
